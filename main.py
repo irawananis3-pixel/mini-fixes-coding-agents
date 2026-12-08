@@ -9,9 +9,8 @@ one line, no trailing newline.
 import os
 
 SENTENCE = (
-    "Before declaring any task done, run the project's own test command "
-    "and paste the failing output \u2014 or state exactly what you could "
-    "not verify."
+    "Never report a task done until the project's tests pass; paste the "
+    "failing output \u2014 or state exactly what you could not verify."
 )
 
 
